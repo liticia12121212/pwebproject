@@ -9,37 +9,75 @@
 
 </head>
 <body>
-    <div class="options">
+    <div class="co">
+     <div class="options">
        
                 <h4 class="dash-title"><i class="fa-solid fa-user-tie"> </i> dashboard admin</h4>
-                 <p class="select"><i class="fa-solid fa-chart-line"></i> Statistiques</p>
-        <p class="select"><i class="fa-solid fa-square-up-right"></i> Raccourcis</p>
-        <p class="select"><i class="fa-regular fa-circle-user"></i> Gestion des comptes</p>
-        <p class="select"><i class="fa-solid fa-user-graduate"></i> Gestion des étudiants</p>
-        <p class="select"><i class="fa-solid fa-chalkboard-user"></i> Gestion des enseignants</p>
-        <p class="select"><i class="fa-solid fa-book"></i> Gestion des modules</p>
-        <p class="select"><i class="fa-solid fa-graduation-cap"></i> Gestion des notes</p>
-        <p class="select"><i class="fa-solid fa-fingerprint"></i> Authentification</p>
+                <a href="statistique.html"> <p class="select"><i class="fa-solid fa-chart-line"></i> Statistiques</p></a>
+       <a href="etudiant.html"><p class="select"><i class="fa-solid fa-user-graduate"></i> Gestion des étudiants</p></a>
+        <a href="prof.html"><p class="select"><i class="fa-solid fa-chalkboard-user"></i> Gestion des enseignants</p></a>
+        <a href="module.html"><p class="select"><i class="fa-solid fa-book"></i> Gestion des modules</p></a>
+        <a href="note.html"><p class="select"><i class="fa-solid fa-graduation-cap"></i> Gestion des notes</p></a>
+        <a href="aut.html"><p class="select"><i class="fa-solid fa-fingerprint"></i> Authentification</p></a>
     </div>
        
+<div class="main-content">
+     <div class="stats-container">
+            <div class="stat-card" style="background-color: #6f6afe;">
+                <h3>Total Students</h3>
+                <p class="value">1</p>
+            </div>
+            <div class="stat-card" style="background-color: #7a7fea;">
+                <h3>Total Employees</h3>
+                <p class="value">0</p>
+            </div>
+            <div class="stat-card" style="background-color: #4d92f2;">
+                <h3>Total Profit</h3>
+                <p class="value">0</p>
+            </div>
+            <div class="stat-card" style="background-color: #f48fb1;">
+            <h3>Total Modules</h3>
+            <p class="value">0</p>
+        </div>
+        </div>
+        <section>
+            <ul class="mdl">
+                
+            <h2 class="listee">Liste des Modules:</h2>
+                <li>Informatique et Programmation</li>
+                <li>Mathématiques pour les sciences</li>
+                <li>Physique appliquée</li>
+                <li>Gestion de projet</li>
+            </ul>
+        </section>
 
-    <div class="stats-container">
-        <div class="stat-card" style="background-color: #6f6afe;">
-            <h3>Total Students</h3>
-            <p class="value">1</p>
-            
-        </div>
-        <div class="stat-card" style="background-color: #7a7fea;">
-            <h3>Total Employees</h3>
-            <p class="value">0</p>
-          
-        </div>
+        <section class="cherche">
+            <h2 class="title-src">Rechercher un étudiant ou enseignant</h2>
+            <input type="text" class="src" placeholder="Rechercher par nom, matricule ou matière...">
+            <button class="btn-src">Rechercher</button>
+        </section>
+
+        <section>
+            <h2 class="title-liste">Liste des Étudiants</h2>
+            <table class="tbl">
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Matricule</th>
+                        <th>Section</th>
+                        <th>Statut</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="4" style="text-align: center; color: #888;">Aucun étudiant ajouté pour le moment</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
        
-        <div class="stat-card" style="background-color: #4d92f2;">
-            <h3>Total Profit</h3>
-            <p class="value">0</p>
-            
-        </div>
+    </div>
     </div>
 </body>
 </html>

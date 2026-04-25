@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="co">
+    <div class="options">
+       
+                <h4 class="dash-title"><i class="fa-solid fa-user-tie"> </i> dashboard enseignants</h4>
+                      <a href="dashprof.html"> <p class="select"><i class="fa-solid fa-chart-line"></i> Profil de l'Enseignant</p></a>
+                <a href="etudianten.html"> <p class="select"><i class="fa-solid fa-chart-line"></i> Liste des Étudiants</p></a>
+        <a href="moyenne.html"><p class="select"><i class="fa-solid fa-chalkboard-user"></i> Calcul des Moyennes</p></a>
+       <a href="absencess.html"><p class="select"><i class="fa-solid fa-fingerprint"></i> Tableau des Absences</p></a>
+    </div>
+<div class="main-content">
+<section class="absence-list">
+    <h2 class="section-title">Liste des Absences des Étudiants</h2>
+
+    <table class="absence-table">
+        <thead>
+            <tr>
+                <th>Nom de l'Étudiant</th>
+                <th>Matière</th>
+                <th>Date de l'Absence</th>
+                <th>Justifiée</th>
+                <th>Commentaires</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Jean Dupont</td>
+                <td>Informatique</td>
+                <td>15/04/2026</td>
+                <td><span class="status justified">Oui</span></td>
+                <td>Justificatif médical reçu</td>
+            </tr>
+            <tr>
+                <td>Marie Martin</td>
+                <td>Mathématiques</td>
+                <td>14/04/2026</td>
+                <td><span class="status not-justified">Non</span></td>
+                <td>Aucune justification fournie</td>
+            </tr>
+            <tr>
+                <td>Pierre Durand</td>
+                <td>Physique</td>
+                <td>16/04/2026</td>
+                <td><span class="status justified">Oui</span></td>
+                <td>Absence pour un entretien</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+    </div>
+    </div>
+</body>
+</html>
