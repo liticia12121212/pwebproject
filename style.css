@@ -42,24 +42,8 @@ transform: translateY(-5px);
     color: #6c63ff;
 }
 
+
 .login{
-    display: inline-block; 
-    transition: transform 0.3s ease;
-    padding: 9px 30px;
-    border-radius: 10px;
-    cursor: pointer;
-    font-size: 16px;
-    font-weight: 600;
-    background-color:rgba(108, 99, 255, 0.2) ;
-    color:#613ddf ;
-    border: 1px solid #613ddf;
-}
-.login:hover{
-    color:#212454 ;
-    background-color: white;
-transform: translateY(-5px);
-}
-.sign{
     display: inline-block; 
     transition: transform 0.3s ease;
     padding: 9px 30px;
@@ -71,7 +55,7 @@ transform: translateY(-5px);
     color:white ;
     border: 1px solid white;
 }
-.sign:hover{
+.login:hover{
     color:#212454 ;
     background-color: white;
 transform: translateY(-5px);
@@ -95,7 +79,7 @@ transform: translateY(-5px);
     
 }
 .container{
-    background-image: url('4c992ea0-6803-42af-a551-343ccb78833c.png');
+    background-image: url('./image/image1.png');
     padding: 50px;
     padding-left: 100px;
    
