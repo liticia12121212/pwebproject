@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="../style.css">
+
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 </head>
@@ -20,33 +21,38 @@
         <a href="note.html"><p class="select"><i class="fa-solid fa-graduation-cap"></i> Gestion des notes</p></a>
         <a href="aut.html"><p class="select"><i class="fa-solid fa-fingerprint"></i> Authentification</p></a>
     </div>
-       
 <div class="main-content">
-    
-       <section class="notes-management">
-    <h2>Gestion des Notes</h2>
+   <section class="student-management">
+    <h2 class="tit">Gestion des Étudiants</h2>
 
-    <div class="search-notes">
-        <h3>Rechercher des notes</h3>
-        <input type="text" placeholder="Rechercher par étudiant, module...">
+    <div class="add-student">
+        <button class="add-btn">Ajouter un étudiant</button>
+    </div>
+    
+    <div class="search-student">
+        <h3>Rechercher un étudiant</h3>
+        <input type="text" placeholder="Rechercher par nom, matricule...">
         <button class="search-btn">Rechercher</button>
     </div>
-    <div class="notes-list">
-        <h3>Liste des Notes</h3>
-        <table class="notes-table">
+    
+    <div class="student-list">
+        <h3>Liste des Étudiants</h3>
+        <table class="students-table">
             <thead>
                 <tr>
-                    <th>Nom de l'étudiant</th>
-                    <th>Module</th>
-                    <th>Note</th>
+                    <th>Nom</th>
+                    <th>Matricule</th>
+                    <th>Section</th>
+                    <th>Statut</th>
                     <th>Actions</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
                     <td>Jean Dupont</td>
-                    <td>Informatique et Programmation</td>
-                    <td>15</td>
+                    <td>20220101</td>
+                    <td>ISIL C</td>
+                    <td>Actif</td>
                     <td>
                         <button class="edit-btn">Modifier</button>
                         <button class="delete-btn">Supprimer</button>
@@ -54,19 +60,16 @@
                 </tr>
                 <tr>
                     <td>Marie Martin</td>
-                    <td>Mathématiques pour les sciences</td>
-                    <td>18</td>
+                    <td>20220202</td>
+                    <td>ISIL C</td>
+                    <td>Actif</td>
                     <td>
                         <button class="edit-btn">Modifier</button>
                         <button class="delete-btn">Supprimer</button>
                     </td>
                 </tr>
-               </tbody>
+                   </tbody>
         </table>
-    </div>
-
-    <div class="add-note">
-        <button class="add-btn">Ajouter une note</button>
     </div>
 </section>
     </div>
