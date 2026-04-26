@@ -1,5 +1,5 @@
-<?php
-require_once 'connexion.php';
+<!-- <?php
+/* require_once 'connexion.php';
 
 $groupes = ['G1', 'G2', 'G3', 'G4'];
 
@@ -48,5 +48,5 @@ for ($i = 1; $i <= 100; $i++) {
 echo " $inserted étudiants insérés avec succès.<br>";
 if ($errors > 0) {
     echo "⚠️ $errors erreurs (doublons ignorés).";
-}
-?>
+} */
+?> -->
