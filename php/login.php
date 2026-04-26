@@ -1,3 +1,59 @@
+<?php
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+session_start();
+
+require_once 'connexion.php';
+
+$erreur = '';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $email = trim($_POST['email'] ?? '');
+    $mdp   = $_POST['password'] ?? '';
+
+    if (empty($email) || empty($mdp)) {
+        $erreur = "Veuillez remplir tous les champs.";
+    } else {
+
+        $stmt = $pdo->prepare("SELECT * FROM administrateur WHERE email = ?");
+        $stmt->execute([$email]);
+        $user = $stmt->fetch();
+        if ($user && password_verify($mdp, $user['mot_de_passe'])) {
+            $_SESSION['role'] = 'admin';
+            $_SESSION['user'] = $user;
+            $_SESSION['id']   = $user['id_admin'];
+            header("Location: dashboard_admin.php");
+            exit();
+        }
+
+        $stmt = $pdo->prepare("SELECT * FROM enseignant WHERE email = ?");
+        $stmt->execute([$email]);
+        $user = $stmt->fetch();
+        if ($user && password_verify($mdp, $user['mot_de_passe'])) {
+            $_SESSION['role'] = 'enseignant';
+            $_SESSION['user'] = $user;
+            $_SESSION['id']   = $user['id_enseignant'];
+            header("Location: dashboard_enseignant.php");
+            exit();
+        }
+
+        $stmt = $pdo->prepare("SELECT * FROM etudiant WHERE email = ?");
+        $stmt->execute([$email]);
+        $user = $stmt->fetch();
+        if ($user && password_verify($mdp, $user['mot_de_passe'])) {
+            $_SESSION['role'] = 'etudiant';
+            $_SESSION['user'] = $user;
+            $_SESSION['id']   = $user['id_etudiant'];
+            header("Location: dashboard_etudiant.php");
+            exit();
+        }
+
+        $erreur = "Email ou mot de passe incorrect.";
+    }
+}
+?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,7 +72,7 @@
                 <p class="pargraphe-explique">Connectez-vous à votre espace personnel</p>
             </div>
             <div class="formulaire">
-                <form action="#" method="POST" class="formulaire">
+                <form action="login.php" method="POST" class="formulaire">
                     <div class="input-container">
                         <label for="email">Votre Email *</label>
                         <br>
@@ -32,7 +88,9 @@
                         <input type="checkbox" id="remember" name="remember">
                         <label for="remember">Se souvenir de moi</label>
                     </div>
-
+                   <?php if ($erreur): ?>
+                   <p style="color:red; font-size:14px;"><?= htmlspecialchars($erreur) ?></p>
+                   <?php endif; ?>
                     <button type="submit" class="btn-sub">Se connecter</button>
                 </form>
             </div>
