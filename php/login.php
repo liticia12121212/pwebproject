@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['role'] = 'admin';
             $_SESSION['user'] = $user;
             $_SESSION['id']   = $user['id_admin'];
-            header("Location: dashboard_admin.php");
+            header("Location: statistique.php");
             exit();
         }
 
@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['role'] = 'enseignant';
             $_SESSION['user'] = $user;
             $_SESSION['id']   = $user['id_enseignant'];
-            header("Location: dashboard_enseignant.php");
+            header("Location: dashprof.php");
             exit();
         }
 
@@ -44,7 +44,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['role'] = 'etudiant';
             $_SESSION['user'] = $user;
             $_SESSION['id']   = $user['id_etudiant'];
-            header("Location: dashboard_etudiant.php");
+            header("Location: dashbordetu.php");
             exit();
         }
 
@@ -103,4 +103,3 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
     </div>
 </body>
-</html>
